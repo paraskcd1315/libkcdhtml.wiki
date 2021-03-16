@@ -22,11 +22,11 @@ It also provides an easier way to append multiple DOM Elements as children to an
      className: ,//For Element's class
      id: ,//For Element's id
      innerHTML: ,//For adding html data inside element
-     attribute: ,//For custom Attributes
+     attribute: //For custom Attributes
  })
  /* - To Append multiple items to an HTML Element */
  domMaker.domAppender({
-     div: //Element where to add items,
-     children: []
+     div: ,//Element where to add items
+     children: [] //All the Elements in form of an Array
  })
 ```
