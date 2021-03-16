@@ -41,8 +41,8 @@ drawer.init({
 ```
 
 ### Misc Functions can be used anywhere throughout the widget
-`drawer.openApp();` to open app
-`drawer.animateIcon();` to start animation for the app icon
-`drawer.invokeMenu = true/false;` related for menujs, to detect if menu is invoked or not
-`drawer.movedWhilePressing = true/false;` related to swiping gestures from touch, useful to disable invoking of an app whilst swiping the drawer.
+* `drawer.openApp();` to open app
+* `drawer.animateIcon();` to start animation for the app icon
+* `drawer.invokeMenu = true/false;` related for menujs, to detect if menu is invoked or not
+* `drawer.movedWhilePressing = true/false;` related to swiping gestures from touch, useful to disable invoking of an app whilst swiping the drawer.
 
